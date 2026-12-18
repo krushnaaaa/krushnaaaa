@@ -1,9 +1,20 @@
-- 👋 Hi, I’m @krushnaaaa
-- 🌱 I’m currently learning AIML
-- 💞️ I’m looking for job ...
-- 📫 bagulkrushna111@gmail.com 
+# Hi there 👋 I'm Krushna Bagul
 
-<!---
-krushnaaaa/krushnaaaa is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🚀 Python Backend Developer | AI/ML Enthusiast | Django Developer
+
+🎓 Final Year B.Tech CSE Student
+
+💻 Building real-world projects with Python, Django, DRF, PostgreSQL, React & AI.
+
+🌱 Currently learning: Redis • Docker • System Design • Generative AI
+
+🎯 Goal: To become a Software Engineer at a top MNC.
+
+### Tech Stack
+Python • Django • DRF • PostgreSQL • React • Git • Docker • Linux
+
+📫 Connect with me:
+- LinkedIn: linkedin.com/in/krushna-bagul-87b906292
+- GitHub: github.com/krushnaaaa
+
+> *"Code. Learn. Build. Repeat."* 🚀
